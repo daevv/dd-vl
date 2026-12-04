@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danildediaev.ru/sitemap.xml
