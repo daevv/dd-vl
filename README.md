@@ -53,27 +53,28 @@ calLink: "dd-vl/nicetomeetyou"
 
 Если очистить `calLink`, кнопки вернутся в Telegram. Это запасной вариант: человек пишет, ты сам предлагаешь слоты.
 
-## 2. Как выложить
+## 2. Сайт уже выложен
 
-### Вариант А — Netlify Drop (самый быстрый)
+Живая ссылка: **https://daevv.github.io/dd-vl/**
 
-1. Открой [app.netlify.com/drop](https://app.netlify.com/drop).
-2. Перетащи папку `site` целиком.
-3. Получишь ссылку вида `https://random-name.netlify.app`.
-4. Поставь её в Instagram → «Ссылка в профиле».
-5. Если захочешь обновить сайт — перетащи папку снова или подключи Git.
+Репозиторий: [daevv/dd-vl](https://github.com/daevv/dd-vl) (публичный, GitHub Pages, ветка `main`, корень).
 
-### Вариант Б — GitHub Pages
+Обновить сайт:
 
-1. Залей папку `site` в репозиторий.
-2. Settings → Pages → Deploy from branch → `main` / root.
-3. Ссылка будет `https://твой-ник.github.io/репозиторий/`.
+```bash
+cd site
+git add -A && git commit -m "что поменял"
+git push
+```
 
-### Вариант В — Vercel
+Pages пересоберётся сам за 1–2 минуты.
 
-Импортируй папку как статический проект. Для статики Vercel бесплатный.
+### Если понадобится переехать
 
-Домен можно не покупать. Ссылка `*.netlify.app` выглядит нормально, а позже можно подключить свой.
+- **Netlify Drop** — перетащить папку `site` на [app.netlify.com/drop](https://app.netlify.com/drop).
+- **Vercel** — импортировать папку как статический проект.
+
+Если домен/репозиторий сменится, поправить абсолютные ссылки в `index.html`, `session.html`, `reviews.html`: `canonical`, `og:url`, `og:image`.
 
 ## 3. Что менять в тексте
 
