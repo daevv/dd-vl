@@ -55,7 +55,7 @@ calLink: "dd-vl/nicetomeetyou"
 
 ## 2. Сайт уже выложен
 
-Живая ссылка: **https://daevv.github.io/dd-vl/**
+Живая ссылка: **https://danildediaev.ru/**
 
 Репозиторий: [daevv/dd-vl](https://github.com/daevv/dd-vl) (публичный, GitHub Pages, ветка `main`, корень).
 
