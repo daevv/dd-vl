@@ -39,7 +39,7 @@
 ```js
 window.SITE_CONFIG = {
   calLink: "твой-ник/30min",
-  telegramUrl: "https://t.me/since_daev"
+  telegramUrl: "https://t.me/daevvv"
 };
 ```
 

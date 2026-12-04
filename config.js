@@ -10,5 +10,5 @@
 // календарь Cal.com в попапе, не уводя человека с сайта.
 window.SITE_CONFIG = {
   calLink: "dd-vl/nicetomeetyou",
-  telegramUrl: "https://t.me/since_daev"
+  telegramUrl: "https://t.me/daevvv"
 };

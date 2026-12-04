@@ -7,7 +7,7 @@
     .replace(/^https?:\/\/(?:www\.)?cal\.com\//i, "")
     .replace(/^\/+|\/+$/g, "");
 
-  var telegramUrl = String(config.telegramUrl || "https://t.me/since_daev").trim();
+  var telegramUrl = String(config.telegramUrl || "https://t.me/daevvv").trim();
   var bookingUrl = calLink ? "https://cal.com/" + calLink : telegramUrl;
 
   document.querySelectorAll("[data-booking]").forEach(function (link) {
