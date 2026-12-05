@@ -77,6 +77,8 @@ git push
 
 Pages пересоберётся сам за 1–2 минуты.
 
+Если меняешь только `styles.css`, подними версию в ссылке `styles.css?v=...` во всех трёх HTML — иначе браузер может показать старый CSS из кэша.
+
 ### Если понадобится переехать
 
 - **Netlify Drop** — перетащить папку `site` на [app.netlify.com/drop](https://app.netlify.com/drop).
